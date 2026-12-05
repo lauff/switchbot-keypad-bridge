@@ -1,0 +1,19 @@
+{
+	"name": "switchbot-keypad-bridge",
+	"image": "mcr.microsoft.com/devcontainers/python:3-3.12-trixie",
+	"postCreateCommand": "pip install --user esphome",
+	"forwardPorts": [
+		6052
+	],
+	"mounts": [
+		"source=platformio-cache,target=/home/vscode/.platformio,type=volume"
+	],
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ESPHome.esphome-vscode",
+				"ms-vscode.cpptools"
+			]
+		}
+	}
+}

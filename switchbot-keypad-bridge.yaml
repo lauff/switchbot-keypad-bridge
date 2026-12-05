@@ -2,16 +2,16 @@ esphome:
   name: switchbot-keypad-bridge
 
 esp32:
-  board: seeed_xiao_esp32s3
-  variant: esp32s3
-  flash_size: 8MB
+  board: m5stack-atom
+  variant: ESP32
+  flash_size: 4MB
   framework:
     type: esp-idf
 
 psram:
-  mode: octal
-  speed: 80MHz
-
+  mode: quad
+  speed: 40MHZ
+  
 external_components:
   - source: github://pierluigizagaria/switchbot-keypad-bridge
     components: [switchbot_keypad_bridge]
